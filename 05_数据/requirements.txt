@@ -1,0 +1,4 @@
+requests
+beautifulsoup4
+rapidocr_onnxruntime
+playwright

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+06_本地数据/*
+!06_本地数据/.gitkeep
+!06_本地数据/posts.sqlite
+!06_本地数据/posts.*.sqlite
+!06_本地数据/facts.sqlite
+!06_本地数据/facts.*.sqlite
+06_本地数据/session/
+*.log
